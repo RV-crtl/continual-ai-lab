@@ -90,3 +90,7 @@
 {"expected": -48, "kind": "powers", "label_source": "deterministic_generator", "question": "Calculate 11 squared minus 13 squared.", "seed": 89, "verified": true}
 {"expected": -483, "kind": "addition", "label_source": "deterministic_generator", "question": "Calculate (-232) + (-251).", "seed": 90, "verified": true}
 {"expected": -2418, "kind": "multiplication", "label_source": "deterministic_generator", "question": "Calculate (-62) times (39).", "seed": 91, "verified": true}
+{"expected": 39, "kind": "division", "label_source": "deterministic_generator", "question": "Calculate (1248) divided by (32).", "seed": 92, "verified": true}
+{"expected": 45, "kind": "remainder", "label_source": "deterministic_generator", "question": "Find the nonnegative remainder when 3645 is divided by 50.", "seed": 93, "verified": true}
+{"expected": -36, "kind": "linear", "label_source": "deterministic_generator", "question": "Solve for integer x: (-2)*x + (-39) = 33.", "seed": 94, "verified": true}
+{"expected": -85, "kind": "powers", "label_source": "deterministic_generator", "question": "Calculate 6 squared minus 11 squared.", "seed": 95, "verified": true}
