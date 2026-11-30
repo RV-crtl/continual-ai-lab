@@ -94,3 +94,7 @@
 {"expected": 45, "kind": "remainder", "label_source": "deterministic_generator", "question": "Find the nonnegative remainder when 3645 is divided by 50.", "seed": 93, "verified": true}
 {"expected": -36, "kind": "linear", "label_source": "deterministic_generator", "question": "Solve for integer x: (-2)*x + (-39) = 33.", "seed": 94, "verified": true}
 {"expected": -85, "kind": "powers", "label_source": "deterministic_generator", "question": "Calculate 6 squared minus 11 squared.", "seed": 95, "verified": true}
+{"expected": 441, "kind": "addition", "label_source": "deterministic_generator", "question": "Calculate (708) + (-267).", "seed": 96, "verified": true}
+{"expected": -1104, "kind": "multiplication", "label_source": "deterministic_generator", "question": "Calculate (48) times (-23).", "seed": 97, "verified": true}
+{"expected": -1, "kind": "division", "label_source": "deterministic_generator", "question": "Calculate (-33) divided by (33).", "seed": 98, "verified": true}
+{"expected": 18, "kind": "remainder", "label_source": "deterministic_generator", "question": "Find the nonnegative remainder when 4193 is divided by 25.", "seed": 99, "verified": true}
