@@ -1,14 +1,14 @@
 {
-  "cycles": 42,
+  "cycles": 44,
   "calls": {
-    "learner": 42,
-    "optimiser": 42,
-    "verifier": 232
+    "learner": 44,
+    "optimiser": 44,
+    "verifier": 244
   },
   "seconds": {
-    "learner": 143.39141243800003,
-    "optimiser": 57.878895479000086,
-    "verifier": 215.5693249429999
+    "learner": 151.72288245300004,
+    "optimiser": 60.5075590920001,
+    "verifier": 227.57994628599994
   },
   "strategies": {
     "few_shot": {
@@ -20,11 +20,11 @@
       "correct": 5
     },
     "explicit_format": {
-      "n": 17,
-      "correct": 7
+      "n": 19,
+      "correct": 9
     }
   },
-  "verified_correct": 101,
+  "verified_correct": 108,
   "recent_parseable": [
     true,
     true,

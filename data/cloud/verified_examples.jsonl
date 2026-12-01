@@ -98,3 +98,7 @@
 {"expected": -1104, "kind": "multiplication", "label_source": "deterministic_generator", "question": "Calculate (48) times (-23).", "seed": 97, "verified": true}
 {"expected": -1, "kind": "division", "label_source": "deterministic_generator", "question": "Calculate (-33) divided by (33).", "seed": 98, "verified": true}
 {"expected": 18, "kind": "remainder", "label_source": "deterministic_generator", "question": "Find the nonnegative remainder when 4193 is divided by 25.", "seed": 99, "verified": true}
+{"expected": 34, "kind": "linear", "label_source": "deterministic_generator", "question": "Solve for integer x: (-6)*x + (-5) = -209.", "seed": 100, "verified": true}
+{"expected": 0, "kind": "powers", "label_source": "deterministic_generator", "question": "Calculate 2 squared minus 2 squared.", "seed": 101, "verified": true}
+{"expected": 147, "kind": "addition", "label_source": "deterministic_generator", "question": "Calculate (555) + (-408).", "seed": 102, "verified": true}
+{"expected": -2220, "kind": "multiplication", "label_source": "deterministic_generator", "question": "Calculate (74) times (-30).", "seed": 103, "verified": true}
