@@ -102,3 +102,7 @@
 {"expected": 0, "kind": "powers", "label_source": "deterministic_generator", "question": "Calculate 2 squared minus 2 squared.", "seed": 101, "verified": true}
 {"expected": 147, "kind": "addition", "label_source": "deterministic_generator", "question": "Calculate (555) + (-408).", "seed": 102, "verified": true}
 {"expected": -2220, "kind": "multiplication", "label_source": "deterministic_generator", "question": "Calculate (74) times (-30).", "seed": 103, "verified": true}
+{"expected": 2, "kind": "division", "label_source": "deterministic_generator", "question": "Calculate (86) divided by (43).", "seed": 104, "verified": true}
+{"expected": 9, "kind": "remainder", "label_source": "deterministic_generator", "question": "Find the nonnegative remainder when 1885 is divided by 28.", "seed": 105, "verified": true}
+{"expected": 23, "kind": "linear", "label_source": "deterministic_generator", "question": "Solve for integer x: (-10)*x + (34) = -196.", "seed": 106, "verified": true}
+{"expected": 36, "kind": "powers", "label_source": "deterministic_generator", "question": "Calculate 10 squared minus 8 squared.", "seed": 107, "verified": true}
