@@ -106,3 +106,7 @@
 {"expected": 9, "kind": "remainder", "label_source": "deterministic_generator", "question": "Find the nonnegative remainder when 1885 is divided by 28.", "seed": 105, "verified": true}
 {"expected": 23, "kind": "linear", "label_source": "deterministic_generator", "question": "Solve for integer x: (-10)*x + (34) = -196.", "seed": 106, "verified": true}
 {"expected": 36, "kind": "powers", "label_source": "deterministic_generator", "question": "Calculate 10 squared minus 8 squared.", "seed": 107, "verified": true}
+{"expected": -448, "kind": "addition", "label_source": "deterministic_generator", "question": "Calculate (63) + (-511).", "seed": 108, "verified": true}
+{"expected": -4234, "kind": "multiplication", "label_source": "deterministic_generator", "question": "Calculate (58) times (-73).", "seed": 109, "verified": true}
+{"expected": -28, "kind": "division", "label_source": "deterministic_generator", "question": "Calculate (-140) divided by (5).", "seed": 110, "verified": true}
+{"expected": 44, "kind": "remainder", "label_source": "deterministic_generator", "question": "Find the nonnegative remainder when 1740 is divided by 53.", "seed": 111, "verified": true}
