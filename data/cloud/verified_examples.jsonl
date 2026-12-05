@@ -110,3 +110,7 @@
 {"expected": -4234, "kind": "multiplication", "label_source": "deterministic_generator", "question": "Calculate (58) times (-73).", "seed": 109, "verified": true}
 {"expected": -28, "kind": "division", "label_source": "deterministic_generator", "question": "Calculate (-140) divided by (5).", "seed": 110, "verified": true}
 {"expected": 44, "kind": "remainder", "label_source": "deterministic_generator", "question": "Find the nonnegative remainder when 1740 is divided by 53.", "seed": 111, "verified": true}
+{"expected": 2, "kind": "linear", "label_source": "deterministic_generator", "question": "Solve for integer x: (-2)*x + (64) = 60.", "seed": 112, "verified": true}
+{"expected": 91, "kind": "powers", "label_source": "deterministic_generator", "question": "Calculate 10 squared minus 3 squared.", "seed": 113, "verified": true}
+{"expected": -1336, "kind": "addition", "label_source": "deterministic_generator", "question": "Calculate (-592) + (-744).", "seed": 114, "verified": true}
+{"expected": 320, "kind": "multiplication", "label_source": "deterministic_generator", "question": "Calculate (8) times (40).", "seed": 115, "verified": true}
