@@ -114,3 +114,7 @@
 {"expected": 91, "kind": "powers", "label_source": "deterministic_generator", "question": "Calculate 10 squared minus 3 squared.", "seed": 113, "verified": true}
 {"expected": -1336, "kind": "addition", "label_source": "deterministic_generator", "question": "Calculate (-592) + (-744).", "seed": 114, "verified": true}
 {"expected": 320, "kind": "multiplication", "label_source": "deterministic_generator", "question": "Calculate (8) times (40).", "seed": 115, "verified": true}
+{"expected": 23, "kind": "division", "label_source": "deterministic_generator", "question": "Calculate (782) divided by (34).", "seed": 116, "verified": true}
+{"expected": 27, "kind": "remainder", "label_source": "deterministic_generator", "question": "Find the nonnegative remainder when 2001 is divided by 42.", "seed": 117, "verified": true}
+{"expected": 53, "kind": "linear", "label_source": "deterministic_generator", "question": "Solve for integer x: (-9)*x + (-14) = -491.", "seed": 118, "verified": true}
+{"expected": -128, "kind": "powers", "label_source": "deterministic_generator", "question": "Calculate 4 squared minus 12 squared.", "seed": 119, "verified": true}
