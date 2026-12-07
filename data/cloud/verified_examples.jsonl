@@ -118,3 +118,7 @@
 {"expected": 27, "kind": "remainder", "label_source": "deterministic_generator", "question": "Find the nonnegative remainder when 2001 is divided by 42.", "seed": 117, "verified": true}
 {"expected": 53, "kind": "linear", "label_source": "deterministic_generator", "question": "Solve for integer x: (-9)*x + (-14) = -491.", "seed": 118, "verified": true}
 {"expected": -128, "kind": "powers", "label_source": "deterministic_generator", "question": "Calculate 4 squared minus 12 squared.", "seed": 119, "verified": true}
+{"expected": 351, "kind": "addition", "label_source": "deterministic_generator", "question": "Calculate (-385) + (736).", "seed": 120, "verified": true}
+{"expected": -1863, "kind": "multiplication", "label_source": "deterministic_generator", "question": "Calculate (27) times (-69).", "seed": 121, "verified": true}
+{"expected": 2, "kind": "division", "label_source": "deterministic_generator", "question": "Calculate (86) divided by (43).", "seed": 122, "verified": true}
+{"expected": 17, "kind": "remainder", "label_source": "deterministic_generator", "question": "Find the nonnegative remainder when 1328 is divided by 23.", "seed": 123, "verified": true}
