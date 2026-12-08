@@ -122,3 +122,7 @@
 {"expected": -1863, "kind": "multiplication", "label_source": "deterministic_generator", "question": "Calculate (27) times (-69).", "seed": 121, "verified": true}
 {"expected": 2, "kind": "division", "label_source": "deterministic_generator", "question": "Calculate (86) divided by (43).", "seed": 122, "verified": true}
 {"expected": 17, "kind": "remainder", "label_source": "deterministic_generator", "question": "Find the nonnegative remainder when 1328 is divided by 23.", "seed": 123, "verified": true}
+{"expected": -50, "kind": "linear", "label_source": "deterministic_generator", "question": "Solve for integer x: (-5)*x + (28) = 278.", "seed": 124, "verified": true}
+{"expected": 0, "kind": "powers", "label_source": "deterministic_generator", "question": "Calculate 13 squared minus 13 squared.", "seed": 125, "verified": true}
+{"expected": 574, "kind": "addition", "label_source": "deterministic_generator", "question": "Calculate (1471) + (-897).", "seed": 126, "verified": true}
+{"expected": -1680, "kind": "multiplication", "label_source": "deterministic_generator", "question": "Calculate (42) times (-40).", "seed": 127, "verified": true}
