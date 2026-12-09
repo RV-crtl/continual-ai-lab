@@ -126,3 +126,7 @@
 {"expected": 0, "kind": "powers", "label_source": "deterministic_generator", "question": "Calculate 13 squared minus 13 squared.", "seed": 125, "verified": true}
 {"expected": 574, "kind": "addition", "label_source": "deterministic_generator", "question": "Calculate (1471) + (-897).", "seed": 126, "verified": true}
 {"expected": -1680, "kind": "multiplication", "label_source": "deterministic_generator", "question": "Calculate (42) times (-40).", "seed": 127, "verified": true}
+{"expected": -27, "kind": "division", "label_source": "deterministic_generator", "question": "Calculate (-540) divided by (20).", "seed": 128, "verified": true}
+{"expected": 8, "kind": "remainder", "label_source": "deterministic_generator", "question": "Find the nonnegative remainder when 716 is divided by 12.", "seed": 129, "verified": true}
+{"expected": 21, "kind": "linear", "label_source": "deterministic_generator", "question": "Solve for integer x: (12)*x + (-56) = 196.", "seed": 130, "verified": true}
+{"expected": 75, "kind": "powers", "label_source": "deterministic_generator", "question": "Calculate 10 squared minus 5 squared.", "seed": 131, "verified": true}
