@@ -130,3 +130,7 @@
 {"expected": 8, "kind": "remainder", "label_source": "deterministic_generator", "question": "Find the nonnegative remainder when 716 is divided by 12.", "seed": 129, "verified": true}
 {"expected": 21, "kind": "linear", "label_source": "deterministic_generator", "question": "Solve for integer x: (12)*x + (-56) = 196.", "seed": 130, "verified": true}
 {"expected": 75, "kind": "powers", "label_source": "deterministic_generator", "question": "Calculate 10 squared minus 5 squared.", "seed": 131, "verified": true}
+{"expected": -2379, "kind": "addition", "label_source": "deterministic_generator", "question": "Calculate (-1412) + (-967).", "seed": 132, "verified": true}
+{"expected": -1431, "kind": "multiplication", "label_source": "deterministic_generator", "question": "Calculate (53) times (-27).", "seed": 133, "verified": true}
+{"expected": -48, "kind": "division", "label_source": "deterministic_generator", "question": "Calculate (-1920) divided by (40).", "seed": 134, "verified": true}
+{"expected": 5, "kind": "remainder", "label_source": "deterministic_generator", "question": "Find the nonnegative remainder when 3065 is divided by 12.", "seed": 135, "verified": true}
