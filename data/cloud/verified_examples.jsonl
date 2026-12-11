@@ -134,3 +134,7 @@
 {"expected": -1431, "kind": "multiplication", "label_source": "deterministic_generator", "question": "Calculate (53) times (-27).", "seed": 133, "verified": true}
 {"expected": -48, "kind": "division", "label_source": "deterministic_generator", "question": "Calculate (-1920) divided by (40).", "seed": 134, "verified": true}
 {"expected": 5, "kind": "remainder", "label_source": "deterministic_generator", "question": "Find the nonnegative remainder when 3065 is divided by 12.", "seed": 135, "verified": true}
+{"expected": -43, "kind": "linear", "label_source": "deterministic_generator", "question": "Solve for integer x: (12)*x + (-45) = -561.", "seed": 136, "verified": true}
+{"expected": 19, "kind": "powers", "label_source": "deterministic_generator", "question": "Calculate 10 squared minus 9 squared.", "seed": 137, "verified": true}
+{"expected": -320, "kind": "addition", "label_source": "deterministic_generator", "question": "Calculate (629) + (-949).", "seed": 138, "verified": true}
+{"expected": 61, "kind": "multiplication", "label_source": "deterministic_generator", "question": "Calculate (61) times (1).", "seed": 139, "verified": true}
