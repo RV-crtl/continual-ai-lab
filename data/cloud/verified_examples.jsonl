@@ -138,3 +138,7 @@
 {"expected": 19, "kind": "powers", "label_source": "deterministic_generator", "question": "Calculate 10 squared minus 9 squared.", "seed": 137, "verified": true}
 {"expected": -320, "kind": "addition", "label_source": "deterministic_generator", "question": "Calculate (629) + (-949).", "seed": 138, "verified": true}
 {"expected": 61, "kind": "multiplication", "label_source": "deterministic_generator", "question": "Calculate (61) times (1).", "seed": 139, "verified": true}
+{"expected": 24, "kind": "division", "label_source": "deterministic_generator", "question": "Calculate (72) divided by (3).", "seed": 140, "verified": true}
+{"expected": 34, "kind": "remainder", "label_source": "deterministic_generator", "question": "Find the nonnegative remainder when 984 is divided by 50.", "seed": 141, "verified": true}
+{"expected": -30, "kind": "linear", "label_source": "deterministic_generator", "question": "Solve for integer x: (8)*x + (-87) = -327.", "seed": 142, "verified": true}
+{"expected": 0, "kind": "powers", "label_source": "deterministic_generator", "question": "Calculate 4 squared minus 4 squared.", "seed": 143, "verified": true}
