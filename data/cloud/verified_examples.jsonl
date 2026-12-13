@@ -142,3 +142,7 @@
 {"expected": 34, "kind": "remainder", "label_source": "deterministic_generator", "question": "Find the nonnegative remainder when 984 is divided by 50.", "seed": 141, "verified": true}
 {"expected": -30, "kind": "linear", "label_source": "deterministic_generator", "question": "Solve for integer x: (8)*x + (-87) = -327.", "seed": 142, "verified": true}
 {"expected": 0, "kind": "powers", "label_source": "deterministic_generator", "question": "Calculate 4 squared minus 4 squared.", "seed": 143, "verified": true}
+{"expected": 1393, "kind": "addition", "label_source": "deterministic_generator", "question": "Calculate (210) + (1183).", "seed": 144, "verified": true}
+{"expected": 1400, "kind": "multiplication", "label_source": "deterministic_generator", "question": "Calculate (25) times (56).", "seed": 145, "verified": true}
+{"expected": -15, "kind": "division", "label_source": "deterministic_generator", "question": "Calculate (-315) divided by (21).", "seed": 146, "verified": true}
+{"expected": 5, "kind": "remainder", "label_source": "deterministic_generator", "question": "Find the nonnegative remainder when 3113 is divided by 14.", "seed": 147, "verified": true}
