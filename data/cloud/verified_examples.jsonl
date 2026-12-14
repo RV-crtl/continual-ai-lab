@@ -146,3 +146,7 @@
 {"expected": 1400, "kind": "multiplication", "label_source": "deterministic_generator", "question": "Calculate (25) times (56).", "seed": 145, "verified": true}
 {"expected": -15, "kind": "division", "label_source": "deterministic_generator", "question": "Calculate (-315) divided by (21).", "seed": 146, "verified": true}
 {"expected": 5, "kind": "remainder", "label_source": "deterministic_generator", "question": "Find the nonnegative remainder when 3113 is divided by 14.", "seed": 147, "verified": true}
+{"expected": 32, "kind": "linear", "label_source": "deterministic_generator", "question": "Solve for integer x: (-2)*x + (51) = -13.", "seed": 148, "verified": true}
+{"expected": -133, "kind": "powers", "label_source": "deterministic_generator", "question": "Calculate 6 squared minus 13 squared.", "seed": 149, "verified": true}
+{"expected": -1212, "kind": "addition", "label_source": "deterministic_generator", "question": "Calculate (-1340) + (128).", "seed": 150, "verified": true}
+{"expected": 1736, "kind": "multiplication", "label_source": "deterministic_generator", "question": "Calculate (56) times (31).", "seed": 151, "verified": true}
