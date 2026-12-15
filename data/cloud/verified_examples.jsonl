@@ -150,3 +150,7 @@
 {"expected": -133, "kind": "powers", "label_source": "deterministic_generator", "question": "Calculate 6 squared minus 13 squared.", "seed": 149, "verified": true}
 {"expected": -1212, "kind": "addition", "label_source": "deterministic_generator", "question": "Calculate (-1340) + (128).", "seed": 150, "verified": true}
 {"expected": 1736, "kind": "multiplication", "label_source": "deterministic_generator", "question": "Calculate (56) times (31).", "seed": 151, "verified": true}
+{"expected": -20, "kind": "division", "label_source": "deterministic_generator", "question": "Calculate (-120) divided by (6).", "seed": 152, "verified": true}
+{"expected": 26, "kind": "remainder", "label_source": "deterministic_generator", "question": "Find the nonnegative remainder when 4250 is divided by 32.", "seed": 153, "verified": true}
+{"expected": -23, "kind": "linear", "label_source": "deterministic_generator", "question": "Solve for integer x: (4)*x + (-83) = -175.", "seed": 154, "verified": true}
+{"expected": 0, "kind": "powers", "label_source": "deterministic_generator", "question": "Calculate 5 squared minus 5 squared.", "seed": 155, "verified": true}
