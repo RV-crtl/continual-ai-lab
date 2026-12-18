@@ -162,3 +162,7 @@
 {"expected": -9, "kind": "powers", "label_source": "deterministic_generator", "question": "Calculate 4 squared minus 5 squared.", "seed": 161, "verified": true}
 {"expected": 1101, "kind": "addition", "label_source": "deterministic_generator", "question": "Calculate (1214) + (-113).", "seed": 162, "verified": true}
 {"expected": 336, "kind": "multiplication", "label_source": "deterministic_generator", "question": "Calculate (21) times (16).", "seed": 163, "verified": true}
+{"expected": -4, "kind": "division", "label_source": "deterministic_generator", "question": "Calculate (-28) divided by (7).", "seed": 164, "verified": true}
+{"expected": 0, "kind": "remainder", "label_source": "deterministic_generator", "question": "Find the nonnegative remainder when 4395 is divided by 5.", "seed": 165, "verified": true}
+{"expected": 58, "kind": "linear", "label_source": "deterministic_generator", "question": "Solve for integer x: (11)*x + (-52) = 586.", "seed": 166, "verified": true}
+{"expected": 84, "kind": "powers", "label_source": "deterministic_generator", "question": "Calculate 10 squared minus 4 squared.", "seed": 167, "verified": true}
