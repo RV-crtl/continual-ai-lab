@@ -166,3 +166,7 @@
 {"expected": 0, "kind": "remainder", "label_source": "deterministic_generator", "question": "Find the nonnegative remainder when 4395 is divided by 5.", "seed": 165, "verified": true}
 {"expected": 58, "kind": "linear", "label_source": "deterministic_generator", "question": "Solve for integer x: (11)*x + (-52) = 586.", "seed": 166, "verified": true}
 {"expected": 84, "kind": "powers", "label_source": "deterministic_generator", "question": "Calculate 10 squared minus 4 squared.", "seed": 167, "verified": true}
+{"expected": -1863, "kind": "addition", "label_source": "deterministic_generator", "question": "Calculate (-1113) + (-750).", "seed": 168, "verified": true}
+{"expected": -140, "kind": "multiplication", "label_source": "deterministic_generator", "question": "Calculate (10) times (-14).", "seed": 169, "verified": true}
+{"expected": -37, "kind": "division", "label_source": "deterministic_generator", "question": "Calculate (-1554) divided by (42).", "seed": 170, "verified": true}
+{"expected": 11, "kind": "remainder", "label_source": "deterministic_generator", "question": "Find the nonnegative remainder when 3386 is divided by 45.", "seed": 171, "verified": true}
