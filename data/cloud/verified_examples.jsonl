@@ -170,3 +170,7 @@
 {"expected": -140, "kind": "multiplication", "label_source": "deterministic_generator", "question": "Calculate (10) times (-14).", "seed": 169, "verified": true}
 {"expected": -37, "kind": "division", "label_source": "deterministic_generator", "question": "Calculate (-1554) divided by (42).", "seed": 170, "verified": true}
 {"expected": 11, "kind": "remainder", "label_source": "deterministic_generator", "question": "Find the nonnegative remainder when 3386 is divided by 45.", "seed": 171, "verified": true}
+{"expected": -48, "kind": "linear", "label_source": "deterministic_generator", "question": "Solve for integer x: (-9)*x + (-69) = 363.", "seed": 172, "verified": true}
+{"expected": -140, "kind": "powers", "label_source": "deterministic_generator", "question": "Calculate 2 squared minus 12 squared.", "seed": 173, "verified": true}
+{"expected": -247, "kind": "addition", "label_source": "deterministic_generator", "question": "Calculate (1126) + (-1373).", "seed": 174, "verified": true}
+{"expected": 94, "kind": "multiplication", "label_source": "deterministic_generator", "question": "Calculate (-2) times (-47).", "seed": 175, "verified": true}
