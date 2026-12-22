@@ -178,3 +178,7 @@
 {"expected": 5, "kind": "remainder", "label_source": "deterministic_generator", "question": "Find the nonnegative remainder when 4262 is divided by 9.", "seed": 177, "verified": true}
 {"expected": -9, "kind": "linear", "label_source": "deterministic_generator", "question": "Solve for integer x: (1)*x + (-61) = -70.", "seed": 178, "verified": true}
 {"expected": -27, "kind": "powers", "label_source": "deterministic_generator", "question": "Calculate 3 squared minus 6 squared.", "seed": 179, "verified": true}
+{"expected": 1747, "kind": "addition", "label_source": "deterministic_generator", "question": "Calculate (454) + (1293).", "seed": 180, "verified": true}
+{"expected": 636, "kind": "multiplication", "label_source": "deterministic_generator", "question": "Calculate (12) times (53).", "seed": 181, "verified": true}
+{"expected": -32, "kind": "division", "label_source": "deterministic_generator", "question": "Calculate (-800) divided by (25).", "seed": 182, "verified": true}
+{"expected": 0, "kind": "remainder", "label_source": "deterministic_generator", "question": "Find the nonnegative remainder when 3524 is divided by 2.", "seed": 183, "verified": true}
