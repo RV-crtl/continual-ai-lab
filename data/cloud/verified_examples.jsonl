@@ -182,3 +182,7 @@
 {"expected": 636, "kind": "multiplication", "label_source": "deterministic_generator", "question": "Calculate (12) times (53).", "seed": 181, "verified": true}
 {"expected": -32, "kind": "division", "label_source": "deterministic_generator", "question": "Calculate (-800) divided by (25).", "seed": 182, "verified": true}
 {"expected": 0, "kind": "remainder", "label_source": "deterministic_generator", "question": "Find the nonnegative remainder when 3524 is divided by 2.", "seed": 183, "verified": true}
+{"expected": 27, "kind": "linear", "label_source": "deterministic_generator", "question": "Solve for integer x: (2)*x + (-38) = 16.", "seed": 184, "verified": true}
+{"expected": -119, "kind": "powers", "label_source": "deterministic_generator", "question": "Calculate 5 squared minus 12 squared.", "seed": 185, "verified": true}
+{"expected": -114, "kind": "addition", "label_source": "deterministic_generator", "question": "Calculate (-572) + (458).", "seed": 186, "verified": true}
+{"expected": 220, "kind": "multiplication", "label_source": "deterministic_generator", "question": "Calculate (22) times (10).", "seed": 187, "verified": true}
