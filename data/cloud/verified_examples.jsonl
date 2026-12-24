@@ -186,3 +186,7 @@
 {"expected": -119, "kind": "powers", "label_source": "deterministic_generator", "question": "Calculate 5 squared minus 12 squared.", "seed": 185, "verified": true}
 {"expected": -114, "kind": "addition", "label_source": "deterministic_generator", "question": "Calculate (-572) + (458).", "seed": 186, "verified": true}
 {"expected": 220, "kind": "multiplication", "label_source": "deterministic_generator", "question": "Calculate (22) times (10).", "seed": 187, "verified": true}
+{"expected": -41, "kind": "division", "label_source": "deterministic_generator", "question": "Calculate (-738) divided by (18).", "seed": 188, "verified": true}
+{"expected": 9, "kind": "remainder", "label_source": "deterministic_generator", "question": "Find the nonnegative remainder when 3159 is divided by 35.", "seed": 189, "verified": true}
+{"expected": -14, "kind": "linear", "label_source": "deterministic_generator", "question": "Solve for integer x: (-5)*x + (29) = 99.", "seed": 190, "verified": true}
+{"expected": 0, "kind": "powers", "label_source": "deterministic_generator", "question": "Calculate 13 squared minus 13 squared.", "seed": 191, "verified": true}
