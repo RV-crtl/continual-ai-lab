@@ -190,3 +190,7 @@
 {"expected": 9, "kind": "remainder", "label_source": "deterministic_generator", "question": "Find the nonnegative remainder when 3159 is divided by 35.", "seed": 189, "verified": true}
 {"expected": -14, "kind": "linear", "label_source": "deterministic_generator", "question": "Solve for integer x: (-5)*x + (29) = 99.", "seed": 190, "verified": true}
 {"expected": 0, "kind": "powers", "label_source": "deterministic_generator", "question": "Calculate 13 squared minus 13 squared.", "seed": 191, "verified": true}
+{"expected": -130, "kind": "addition", "label_source": "deterministic_generator", "question": "Calculate (906) + (-1036).", "seed": 192, "verified": true}
+{"expected": -3591, "kind": "multiplication", "label_source": "deterministic_generator", "question": "Calculate (-63) times (57).", "seed": 193, "verified": true}
+{"expected": 21, "kind": "division", "label_source": "deterministic_generator", "question": "Calculate (126) divided by (6).", "seed": 194, "verified": true}
+{"expected": 16, "kind": "remainder", "label_source": "deterministic_generator", "question": "Find the nonnegative remainder when 567 is divided by 29.", "seed": 195, "verified": true}
