@@ -194,3 +194,7 @@
 {"expected": -3591, "kind": "multiplication", "label_source": "deterministic_generator", "question": "Calculate (-63) times (57).", "seed": 193, "verified": true}
 {"expected": 21, "kind": "division", "label_source": "deterministic_generator", "question": "Calculate (126) divided by (6).", "seed": 194, "verified": true}
 {"expected": 16, "kind": "remainder", "label_source": "deterministic_generator", "question": "Find the nonnegative remainder when 567 is divided by 29.", "seed": 195, "verified": true}
+{"expected": 30, "kind": "linear", "label_source": "deterministic_generator", "question": "Solve for integer x: (12)*x + (16) = 376.", "seed": 196, "verified": true}
+{"expected": 72, "kind": "powers", "label_source": "deterministic_generator", "question": "Calculate 9 squared minus 3 squared.", "seed": 197, "verified": true}
+{"expected": 2324, "kind": "addition", "label_source": "deterministic_generator", "question": "Calculate (1258) + (1066).", "seed": 198, "verified": true}
+{"expected": 855, "kind": "multiplication", "label_source": "deterministic_generator", "question": "Calculate (-45) times (-19).", "seed": 199, "verified": true}
