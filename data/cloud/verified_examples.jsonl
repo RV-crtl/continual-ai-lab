@@ -198,3 +198,7 @@
 {"expected": 72, "kind": "powers", "label_source": "deterministic_generator", "question": "Calculate 9 squared minus 3 squared.", "seed": 197, "verified": true}
 {"expected": 2324, "kind": "addition", "label_source": "deterministic_generator", "question": "Calculate (1258) + (1066).", "seed": 198, "verified": true}
 {"expected": 855, "kind": "multiplication", "label_source": "deterministic_generator", "question": "Calculate (-45) times (-19).", "seed": 199, "verified": true}
+{"expected": -21, "kind": "division", "label_source": "deterministic_generator", "question": "Calculate (-756) divided by (36).", "seed": 200, "verified": true}
+{"expected": 4, "kind": "remainder", "label_source": "deterministic_generator", "question": "Find the nonnegative remainder when 4204 is divided by 40.", "seed": 201, "verified": true}
+{"expected": -27, "kind": "linear", "label_source": "deterministic_generator", "question": "Solve for integer x: (-9)*x + (-83) = 160.", "seed": 202, "verified": true}
+{"expected": 85, "kind": "powers", "label_source": "deterministic_generator", "question": "Calculate 11 squared minus 6 squared.", "seed": 203, "verified": true}
