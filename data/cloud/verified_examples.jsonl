@@ -206,3 +206,7 @@
 {"expected": -204, "kind": "multiplication", "label_source": "deterministic_generator", "question": "Calculate (51) times (-4).", "seed": 205, "verified": true}
 {"expected": 15, "kind": "division", "label_source": "deterministic_generator", "question": "Calculate (210) divided by (14).", "seed": 206, "verified": true}
 {"expected": 16, "kind": "remainder", "label_source": "deterministic_generator", "question": "Find the nonnegative remainder when 1257 is divided by 17.", "seed": 207, "verified": true}
+{"expected": -48, "kind": "linear", "label_source": "deterministic_generator", "question": "Solve for integer x: (-1)*x + (11) = 59.", "seed": 208, "verified": true}
+{"expected": 36, "kind": "powers", "label_source": "deterministic_generator", "question": "Calculate 10 squared minus 8 squared.", "seed": 209, "verified": true}
+{"expected": -1405, "kind": "addition", "label_source": "deterministic_generator", "question": "Calculate (-1014) + (-391).", "seed": 210, "verified": true}
+{"expected": 96, "kind": "multiplication", "label_source": "deterministic_generator", "question": "Calculate (48) times (2).", "seed": 211, "verified": true}
