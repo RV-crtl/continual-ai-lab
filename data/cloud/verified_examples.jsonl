@@ -210,3 +210,7 @@
 {"expected": 36, "kind": "powers", "label_source": "deterministic_generator", "question": "Calculate 10 squared minus 8 squared.", "seed": 209, "verified": true}
 {"expected": -1405, "kind": "addition", "label_source": "deterministic_generator", "question": "Calculate (-1014) + (-391).", "seed": 210, "verified": true}
 {"expected": 96, "kind": "multiplication", "label_source": "deterministic_generator", "question": "Calculate (48) times (2).", "seed": 211, "verified": true}
+{"expected": 38, "kind": "division", "label_source": "deterministic_generator", "question": "Calculate (494) divided by (13).", "seed": 212, "verified": true}
+{"expected": 39, "kind": "remainder", "label_source": "deterministic_generator", "question": "Find the nonnegative remainder when 753 is divided by 51.", "seed": 213, "verified": true}
+{"expected": 19, "kind": "linear", "label_source": "deterministic_generator", "question": "Solve for integer x: (9)*x + (-43) = 128.", "seed": 214, "verified": true}
+{"expected": -96, "kind": "powers", "label_source": "deterministic_generator", "question": "Calculate 5 squared minus 11 squared.", "seed": 215, "verified": true}
