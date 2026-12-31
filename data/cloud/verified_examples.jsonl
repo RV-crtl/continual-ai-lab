@@ -214,3 +214,7 @@
 {"expected": 39, "kind": "remainder", "label_source": "deterministic_generator", "question": "Find the nonnegative remainder when 753 is divided by 51.", "seed": 213, "verified": true}
 {"expected": 19, "kind": "linear", "label_source": "deterministic_generator", "question": "Solve for integer x: (9)*x + (-43) = 128.", "seed": 214, "verified": true}
 {"expected": -96, "kind": "powers", "label_source": "deterministic_generator", "question": "Calculate 5 squared minus 11 squared.", "seed": 215, "verified": true}
+{"expected": -215, "kind": "addition", "label_source": "deterministic_generator", "question": "Calculate (1157) + (-1372).", "seed": 216, "verified": true}
+{"expected": -216, "kind": "multiplication", "label_source": "deterministic_generator", "question": "Calculate (-72) times (3).", "seed": 217, "verified": true}
+{"expected": 2, "kind": "division", "label_source": "deterministic_generator", "question": "Calculate (52) divided by (26).", "seed": 218, "verified": true}
+{"expected": 25, "kind": "remainder", "label_source": "deterministic_generator", "question": "Find the nonnegative remainder when 2113 is divided by 29.", "seed": 219, "verified": true}
