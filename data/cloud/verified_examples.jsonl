@@ -218,3 +218,7 @@
 {"expected": -216, "kind": "multiplication", "label_source": "deterministic_generator", "question": "Calculate (-72) times (3).", "seed": 217, "verified": true}
 {"expected": 2, "kind": "division", "label_source": "deterministic_generator", "question": "Calculate (52) divided by (26).", "seed": 218, "verified": true}
 {"expected": 25, "kind": "remainder", "label_source": "deterministic_generator", "question": "Find the nonnegative remainder when 2113 is divided by 29.", "seed": 219, "verified": true}
+{"expected": 54, "kind": "linear", "label_source": "deterministic_generator", "question": "Solve for integer x: (-1)*x + (-54) = -108.", "seed": 220, "verified": true}
+{"expected": 128, "kind": "powers", "label_source": "deterministic_generator", "question": "Calculate 12 squared minus 4 squared.", "seed": 221, "verified": true}
+{"expected": -2778, "kind": "addition", "label_source": "deterministic_generator", "question": "Calculate (-1466) + (-1312).", "seed": 222, "verified": true}
+{"expected": -1548, "kind": "multiplication", "label_source": "deterministic_generator", "question": "Calculate (-43) times (36).", "seed": 223, "verified": true}
